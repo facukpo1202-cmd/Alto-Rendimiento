@@ -1,0 +1,13 @@
+{
+  "name": "perfil-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node serve_dashboard.mjs",
+    "check": "node --check app.js && node --check serve_dashboard.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

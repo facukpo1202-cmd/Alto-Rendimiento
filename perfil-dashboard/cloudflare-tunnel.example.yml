@@ -1,0 +1,7 @@
+tunnel: perfil-dashboard
+credentials-file: C:\Users\facuk\.cloudflared\perfil-dashboard.json
+
+ingress:
+  - hostname: perfiles.tu-dominio.com
+    service: http://127.0.0.1:8765
+  - service: http_status:404

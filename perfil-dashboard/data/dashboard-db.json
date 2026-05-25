@@ -1,0 +1,54 @@
+{
+  "profiles": [
+    {
+      "id": "paolo-dorini-2026-05-25",
+      "name": "Paolo Dorini",
+      "evaluationDate": "2026-05-25",
+      "birthDate": "2006-11-07",
+      "age": 19,
+      "sport": "Fútbol",
+      "position": "Extremo",
+      "category": "Profesional",
+      "club": "Central Norte",
+      "dominantLeg": "Derecha",
+      "coach": "Pintos Facundo",
+      "phone": "3875171162",
+      "whatsapp": "3875171162",
+      "email": "paolo.dorini@gmail.com",
+      "studentPassword": "PaoloCN2026",
+      "photoUrl": "./assets/paolo-dorini.jpeg",
+      "heightCm": 170,
+      "weightKg": 69,
+      "sleepHours": "",
+      "pain": "",
+      "stress": "",
+      "motivation": "",
+      "objective": "Tener un propósito que vaya más allá de solo ser jugador de fútbol: dejar algo en las personas y sostener resultados deportivos desde esa base.",
+      "injuries": "Ninguna",
+      "restrictions": "-",
+      "availability": "Todos los días, por la tarde",
+      "trainingGoal": "Poder rendir al máximo en la cancha",
+      "trainingPlanUrl": "",
+      "coachNote": "Para mí es un lugar donde practico constancia y fortalezco mi mentalidad; es un lugar que disfruto.",
+      "nutritionGoal": "",
+      "fvMethod": "Saltos con carga",
+      "encoderCut": 20,
+      "source": "Perfil Paolo Dorini_deportista_central_norte.xlsx",
+      "createdAt": "2026-05-25T00:00:00.000Z",
+      "updatedAt": "2026-05-25T00:00:00.000Z"
+    }
+  ],
+  "registrations": [
+    {
+      "id": "paolo-dorini-login",
+      "email": "paolo.dorini@gmail.com",
+      "whatsapp": "",
+      "password": "PaoloCN2026",
+      "linkedProfileId": "paolo-dorini-2026-05-25",
+      "createdAt": "2026-05-25T18:12:25.344Z",
+      "updatedAt": "2026-05-25T18:34:33.385Z"
+    }
+  ],
+  "checkins": [],
+  "coachWhatsapp": ""
+}

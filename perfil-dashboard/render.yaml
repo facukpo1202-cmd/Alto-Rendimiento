@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: perfil-dashboard
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 24.14.0
+      - key: DATA_PATH
+        value: /var/data/dashboard-db.json
+      - key: ADMIN_CODE
+        sync: false
+    disk:
+      name: perfil-dashboard-data
+      mountPath: /var/data
+      sizeGB: 1
